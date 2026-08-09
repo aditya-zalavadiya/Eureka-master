@@ -1,0 +1,146 @@
+.pageWrapper {
+  font-family: var(--font-sans);
+  padding: 80px 0;
+  text-align: left;
+}
+
+.centerBox {
+  max-width: 480px;
+  margin: 0 auto;
+  background-color: var(--color-white);
+  padding: 40px;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.intro {
+  font-size: 14px;
+  color: var(--color-secondary);
+  line-height: 1.5;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+/* Form Styles */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-transform: uppercase;
+}
+
+.input {
+  border: 1.5px solid var(--color-border);
+  padding: 14px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  width: 100%;
+  background-color: var(--color-white);
+  transition: border-color 0.2s ease;
+}
+
+.input:focus {
+  border-color: var(--color-primary);
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 16px;
+  border-radius: 30px;
+  margin-top: 12px;
+}
+
+.memberNotice {
+  margin-top: 24px;
+  font-size: 13px;
+  color: var(--color-secondary);
+  text-align: center;
+  line-height: 1.6;
+}
+
+.signinLink {
+  font-weight: 700;
+  text-decoration: underline;
+  color: var(--color-primary);
+}
+
+/* Status Result Styles */
+.resultBox {
+  background-color: var(--color-soft-gray);
+  border-radius: 4px;
+  padding: 24px;
+  margin-top: 32px;
+  border: 1px dashed var(--color-border);
+}
+
+.resultTitle {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.orderHeader {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.statusBadge {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.itemList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.orderItem {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 15px;
+  border-top: 1px solid var(--color-border);
+  padding-top: 12px;
+}
+
+.error {
+  color: #c00;
+  font-size: 14px;
+  text-align: center;
+  font-weight: 500;
+}

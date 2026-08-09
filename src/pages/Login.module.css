@@ -1,0 +1,131 @@
+.pageWrapper {
+  font-family: var(--font-sans);
+  padding: 80px 0;
+  text-align: left;
+}
+
+.centerBox {
+  max-width: 480px;
+  margin: 0 auto;
+  background-color: var(--color-white);
+  padding: 40px;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-transform: uppercase;
+}
+
+.input {
+  border: 1.5px solid var(--color-border);
+  padding: 14px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.input:focus {
+  border-color: var(--color-primary);
+}
+
+.loginBtn {
+  width: 100%;
+  padding: 16px;
+  border-radius: 30px;
+  margin-top: 10px;
+}
+
+/* Or Separator */
+.separator {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 24px 0;
+  font-size: 13px;
+  color: var(--color-secondary);
+}
+
+.separator::before,
+.separator::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1.5px solid var(--color-border);
+}
+
+.separator:not(:empty)::before {
+  margin-right: .5em;
+}
+
+.separator:not(:empty)::after {
+  margin-left: .5em;
+}
+
+/* Social Buttons */
+.socialButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.socialBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  border: 1.5px solid var(--color-primary);
+  background-color: var(--color-white);
+  padding: 14px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background-color 0.15s ease;
+}
+
+.socialBtn:hover {
+  background-color: var(--color-soft-gray);
+}
+
+.cantLogin {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 13px;
+}
+
+.cantLoginLink {
+  color: var(--color-primary);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.recaptcha {
+  font-size: 11px;
+  color: var(--color-secondary);
+  text-align: center;
+  margin-top: 24px;
+  line-height: 1.5;
+}

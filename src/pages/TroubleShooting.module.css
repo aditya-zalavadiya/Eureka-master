@@ -1,0 +1,136 @@
+.troubleWrapper {
+  font-family: var(--font-sans);
+  padding: 60px 0 80px;
+  text-align: left;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.layoutBody {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+/* Sidebar topics */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebarHeader {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.topicBtn {
+  text-align: left;
+  font-size: 14px;
+  padding: 10px 14px;
+  border-radius: 4px;
+  color: var(--color-secondary);
+  transition: all 0.15s ease;
+}
+
+.topicBtn:hover {
+  background-color: var(--color-soft-gray);
+  color: var(--color-primary);
+}
+
+.topicBtnActive {
+  background-color: var(--color-primary);
+  color: var(--color-white) !important;
+  font-weight: 700;
+}
+
+/* FAQ Contents */
+.faqCol {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.groupTitle {
+  font-size: 20px;
+  font-weight: 700;
+  border-bottom: 1.5px solid var(--color-border);
+  padding-bottom: 8px;
+}
+
+.accordionList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.accordionItem {
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  overflow: hidden;
+  background-color: var(--color-white);
+  transition: border-color 0.2s ease;
+}
+
+.accordionItemActive {
+  border-color: var(--color-primary);
+}
+
+.accordionTrigger {
+  width: 100%;
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: left;
+  color: var(--color-primary);
+  background: none;
+}
+
+.accordionIcon {
+  font-size: 18px;
+  font-weight: 300;
+  transition: transform 0.2s ease;
+}
+
+.accordionIconRotated {
+  transform: rotate(45deg);
+}
+
+.accordionContent {
+  padding: 0 24px 20px;
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+  border-top: 1px solid transparent;
+  animation: slideDown 0.25s ease;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 900px) {
+  .layoutBody {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}

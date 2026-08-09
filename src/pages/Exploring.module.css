@@ -1,0 +1,123 @@
+.exploringPage {
+  font-family: var(--font-sans);
+  padding-bottom: 80px;
+}
+
+/* Control Header Bar */
+.controlHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 32px;
+  margin-bottom: 24px;
+}
+
+.catalogTitle {
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.controlBtn {
+  font-size: 16px;
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.controlBtn:hover {
+  opacity: 0.7;
+}
+
+.sortDropdownWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.sortSelect {
+  border: none;
+  font-size: 16px;
+  color: var(--color-primary);
+  font-weight: 500;
+  cursor: pointer;
+  background-color: transparent;
+  padding: 4px 8px;
+  appearance: none; /* Hide default arrow */
+  padding-right: 24px;
+}
+
+.sortArrow {
+  position: absolute;
+  right: 6px;
+  pointer-events: none;
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+}
+
+/* Main Layout Grid */
+.layoutBody {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.catalogGrid {
+  flex-grow: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px 16px;
+  transition: grid-template-columns 0.3s ease;
+}
+
+.gridExpanded {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.noProducts {
+  width: 100%;
+  text-align: center;
+  padding: 80px 0;
+  font-size: 18px;
+  color: var(--color-secondary);
+}
+
+.clearAllBtn {
+  margin-top: 16px;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .catalogGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .gridExpanded {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .layoutBody {
+    flex-direction: column;
+  }
+  .catalogGrid, .gridExpanded {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+}
