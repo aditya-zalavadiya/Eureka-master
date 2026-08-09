@@ -1,0 +1,183 @@
+.headerWrapper {
+  width: 100%;
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Top Utility Bar */
+.utilityBar {
+  background-color: var(--color-soft-gray);
+  height: 36px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 48px;
+  font-size: 11px;
+  font-family: var(--font-sans);
+  color: var(--color-primary);
+  font-weight: 500;
+}
+
+.utilityLinks {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.utilityLink {
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.utilityLink:hover {
+  opacity: 0.7;
+}
+
+.divider {
+  width: 1px;
+  height: 12px;
+  background-color: #ccc;
+}
+
+/* Main Navigation Bar */
+.mainHeader {
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 48px;
+}
+
+.logoArea {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.logoText {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.navLink {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 15px;
+  padding: 8px 0;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.navLink:hover {
+  color: var(--color-secondary);
+}
+
+.activeNavLink {
+  color: var(--color-black);
+}
+
+.activeNavLink::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-black);
+}
+
+/* Actions Area */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.searchWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchInput {
+  background-color: var(--color-soft-gray);
+  border: none;
+  border-radius: 100px;
+  padding: 8px 16px 8px 40px;
+  font-size: 14px;
+  width: 180px;
+  transition: width 0.2s ease, background-color 0.2s ease;
+}
+
+.searchInput:focus {
+  width: 240px;
+  background-color: #ededed;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 14px;
+  display: flex;
+  align-items: center;
+  color: var(--color-secondary);
+  pointer-events: none;
+}
+
+.iconButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+  position: relative;
+}
+
+.iconButton:hover {
+  background-color: var(--color-soft-gray);
+}
+
+.badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-size: 9px;
+  font-weight: 700;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .utilityBar {
+    padding: 0 24px;
+  }
+  .mainHeader {
+    padding: 0 24px;
+  }
+  .nav {
+    display: none; /* In production mobile view, this would be a drawer */
+  }
+}
